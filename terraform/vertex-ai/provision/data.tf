@@ -3,7 +3,7 @@ locals {
   resolved_project        = var.project
   ttl_expires_at          = timeadd(timestamp(), "${var.ttl_hours}h")
   budget_enforcement_mode = trimspace(var.budget_alert_email) == "" ? "alert-email-optional-unset" : "alert-email-configured"
-  cf_context               = try(jsondecode(var.cf_context_json), {})
+  cf_context              = try(jsondecode(var.cf_context_json), {})
   cf_originating_identity = try(jsondecode(var.cf_originating_identity_json), {})
   cf_user_id              = try(local.cf_originating_identity.user_id, local.cf_originating_identity.value.user_id, "")
 

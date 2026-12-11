@@ -30,7 +30,7 @@ plans:
   properties:
     ttl_hours: 8
     region: us-central1
-    models: '["gemini-2.0-flash-001","gemini-2.5-flash","gemini-2.5-flash-lite","gemini-2.5-pro","gemini-3.1-flash","gemini-3.1-pro-preview","gemini-3.1-flash-lite-preview","gemini-3-flash-preview","gemini-3-pro-image-preview","claude-sonnet-4-6","claude-opus-4-6","claude-opus-4-5@20251101","claude-haiku-4-5@20251001","claude-sonnet-4-5@20250929"]'
+    models: '["gemini-2.5-flash","gemini-2.5-flash-lite","gemini-2.5-pro","gemini-3-flash-preview","gemini-3.1-flash-lite","gemini-3.1-pro-preview","gemini-3.1-pro-preview-customtools","gemini-3.5-flash","gemini-3.5-flash-lite","gemini-3.6-flash","gemini-3.7-flash","gemini-3.8-flash","gemini-flash-latest","gemini-flash-lite-latest"]'
 - name: standard
   id: a7b8c9d0-e1f2-3456-abcd-456789012401
   description: |
@@ -41,7 +41,7 @@ plans:
   display_name: Standard
   properties:
     region: us-central1
-    models: '["gemini-2.0-flash-001","gemini-2.5-flash","gemini-2.5-flash-lite","gemini-2.5-pro","gemini-3.1-flash","gemini-3.1-pro-preview","gemini-3.1-flash-lite-preview","gemini-3-flash-preview","gemini-3-pro-image-preview","claude-sonnet-4-6","claude-opus-4-6","claude-opus-4-5@20251101","claude-haiku-4-5@20251001","claude-sonnet-4-5@20250929"]'
+    models: '["gemini-2.5-flash","gemini-2.5-flash-lite","gemini-2.5-pro","gemini-3-flash-preview","gemini-3.1-flash-lite","gemini-3.1-pro-preview","gemini-3.1-pro-preview-customtools","gemini-3.5-flash","gemini-3.5-flash-lite","gemini-3.6-flash","gemini-3.7-flash","gemini-3.8-flash","gemini-flash-latest","gemini-flash-lite-latest"]'
 provision:
   plan_inputs:
   - field_name: ttl_hours
@@ -53,8 +53,8 @@ provision:
     details: |
       JSON array of Vertex AI model IDs available in the region, including Gemini and partner models.
       Supported on both sandbox-8h and standard.
-      Example: '["gemini-3.1-pro-preview","claude-sonnet-4-6"]'
-    default: '["gemini-2.0-flash-001","gemini-2.5-flash","gemini-2.5-flash-lite","gemini-2.5-pro","gemini-3.1-flash","gemini-3.1-pro-preview","gemini-3.1-flash-lite-preview","gemini-3-flash-preview","gemini-3-pro-image-preview","claude-sonnet-4-6","claude-opus-4-6","claude-opus-4-5@20251101","claude-haiku-4-5@20251001","claude-sonnet-4-5@20250929"]'
+      Example: '["gemini-3.5-flash","gemini-3.1-pro-preview","gemini-2.5-pro"]'
+    default: '["gemini-2.5-flash","gemini-2.5-flash-lite","gemini-2.5-pro","gemini-3-flash-preview","gemini-3.1-flash-lite","gemini-3.1-pro-preview","gemini-3.1-pro-preview-customtools","gemini-3.5-flash","gemini-3.5-flash-lite","gemini-3.6-flash","gemini-3.7-flash","gemini-3.8-flash","gemini-flash-latest","gemini-flash-lite-latest"]'
   - field_name: budget_amount
     type: number
     details: Monthly USD budget threshold metadata for this instance. Alerting is operator-email based when configured broker-side.
